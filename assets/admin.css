@@ -1,0 +1,29 @@
+.chili-admin .chili-ver{font-size:12px;font-weight:400;color:#888;margin-left:6px}
+.chili-admin .chili-actions{margin:16px 0}
+.chili-admin .chili-empty{max-width:640px;background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:8px 24px 16px;margin-top:16px}
+.chili-admin .chili-table{margin-top:8px}
+.chili-admin .chili-muted{color:#646970}
+.chili-admin .chili-del{color:#b32d2e}
+.chili-admin .chili-box{background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:4px 18px 14px;margin:16px 0}
+.chili-admin .chili-box h3{margin-top:14px}
+.chili-admin .chili-legal{max-width:800px}
+.chili-admin .chili-legal ol{margin-left:20px;line-height:1.7}
+.chili-ev-admin .chili-ev-past td{opacity:.72}
+.chili-ev-admin .chili-ev-filter{margin:16px 0 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chili-ev-admin .chili-ev-counts{line-height:1.8}
+.chili-ev-admin .chili-ev-status{display:inline-block;border-radius:999px;padding:1px 10px;font-size:12px;background:#e7f5ea;color:#14532d;border:1px solid #b7dfc0}
+.chili-ev-admin .chili-ev-status-storniert{background:#fbeaea;color:#8a1f1f;border-color:#f0c2c2}
+.chili-ev-admin .chili-ev-status-anwesend{background:#e6f0fb;color:#0a3d75;border-color:#b9d3f0}
+.chili-ev-admin .chili-ev-status-warteliste{background:#fff6dd;color:#6b4a00;border-color:#edd595}
+.chili-ev-admin .chili-ev-prog{max-width:1200px}
+.chili-ev-admin .chili-ev-prog td{vertical-align:top}
+.chili-ev-admin .chili-ev-prog input[type=time]{width:105px}
+.chili-ev-admin .chili-ev-wide{width:100%;min-width:220px;margin-bottom:4px}
+.chili-ev-admin .chili-ev-prog select[multiple]{min-width:170px;height:auto}
+.chili-ev-admin .chili-ev-media{display:inline-flex;gap:10px;align-items:center}
+.chili-ev-admin .chili-ev-media-img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid #dcdcde}
+.chili-ev-admin .chili-ev-avatar{width:44px;height:44px;object-fit:cover;border-radius:50%}
+.chili-ev-admin .chili-ev-locked{background:#fff6dd;border:1px solid #edd595;border-radius:8px;padding:8px 12px;max-width:760px}
+.chili-ev-admin .chili-ev-rep td{vertical-align:top}
+.chili-ev-admin .chili-ev-rep input[type=text],.chili-ev-admin .chili-ev-rep input[type=number]{max-width:100%}
+@media (max-width:782px){.chili-ev-admin .chili-ev-prog,.chili-ev-admin .chili-ev-rep{display:block;overflow-x:auto}}
